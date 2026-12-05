@@ -66,44 +66,6 @@ hands-on projects and independent learning.
 | Data | Database Systems, Algorithms and Data Structures |
 | Systems | Systems Administration |
 
-## 📖 Currently Learning
-
-### 🌐 Cisco Networking Academy
-- **Cisco Networking Course**
-  - Status: In Progress
-  - Platform: Cisco Networking Academy
-  - Official course title to be confirmed
-
-- **[Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US)**
-  - Status: In Progress
-  - Focus: Network simulation and virtual network configuration
-
-### 🔐 Cybersecurity & Independent Learning
-- Cisco CCNA Preparation (Independent Learning)
-- Linux Hatched
-- Network Engineering and Troubleshooting
-- Full-Stack Development
-
-### 🎓 Academic Project
-- Capstone Project (CSIT321)
-
-## 🚀 Projects & Practical Learning
-
-### 💻 Personal Portfolio Website
-Developing a personal portfolio using HTML, CSS
-and JavaScript to showcase my projects, technical
-knowledge and professional development.
-
-### 🌐 Networking Labs
-Building networking knowledge through Cisco
-coursework and Packet Tracer practice.
-
-### 🔐 Cybersecurity Learning
-Exploring cybersecurity concepts, system security,
-ethical hacking and secure software development.
-
-<!-- Add GitHub repository links as projects are published. -->
-
 ## 🎓 Education
 
 ### Bachelor of Computer Science (Cybersecurity)
@@ -134,6 +96,34 @@ July 2025 – December 2025
 - Network Engineering and Infrastructure
 - Full-Stack Web Development
 - Systems Administration
+
+## 📖 Currently Learning
+
+### 🌐 Cisco Networking Academy
+- **Cisco Networking Course**
+  - Status: In Progress
+  - Platform: Cisco Networking Academy
+  - Official course title to be confirmed
+
+- **[Getting Started with Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US)**
+  - Status: In Progress
+  - Focus: Network simulation and virtual network configuration
+
+### 🔐 Cybersecurity & Independent Learning
+- Cisco CCNA Preparation (Independent Learning)
+- Network Engineering and Troubleshooting
+- Full-Stack Development
+
+### 🎓 Academic Project
+- Capstone Project (CSIT321)
+
+## 🚀 Projects & Practical Learning
+
+### 💻 Personal Portfolio Website
+Developing a personal portfolio using HTML, CSS
+and JavaScript to showcase my projects, technical
+knowledge and professional development.
+
 
 ## 🔗 Connect With Me
 
