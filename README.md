@@ -8,7 +8,7 @@
 🏫 University of Wollongong × SIM Global Education  
 🎯 Interested in Network Engineering, Cybersecurity, IT Infrastructure & Software Development  
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-20D77B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chrisphooo-pwintwai.github.io/PhooPwintWai/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-20D77B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chrisphooo-pwintwai.github.io/PhooPwintWai/home.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phoo-pwint-wai-80794b347)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chrisphooo@gmail.com)
 
